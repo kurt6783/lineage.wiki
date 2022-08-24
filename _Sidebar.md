@@ -1,3 +1,3 @@
 # [Home](https://github.com/kurt6783/lineage/wiki)
 # DB structure
-* [treasure_images](https://github.com/kurt6783/lineage/wiki/treasure_images)
+* [treasure_images 寶物相關圖片](https://github.com/kurt6783/lineage/wiki/treasure_images)
