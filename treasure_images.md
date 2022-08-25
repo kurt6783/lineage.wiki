@@ -12,5 +12,5 @@
 | id            | BigInt       | pk   | N       |               | 流水號            |
 | treasure_id   | BigInt       | fk   | N       |               | 寶物 id          |
 | path          | varchar(300) |      | N       |               | 圖檔位置          |
-| created_at    | DateTime     |      | Y       |               | 新增時間          |
-| updated_at    | DateTime     |      | Y       |               | 異動時間          |
+| created_at    | DateTime     |      | N       |               | 新增時間          |
+| updated_at    | DateTime     |      | N       |               | 異動時間          |
