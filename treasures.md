@@ -15,7 +15,7 @@
 | selling_price | Int          |      | Y       |               | 寶物售價              |
 | created_at    | DateTime     |      | Y       |               | 新增時間              |
 | updated_at    | DateTime     |      | Y       |               | 異動時間              |
-| title         | varchar(255) |      | N       | ''            |                      |
+| title         | varchar(255) |      | N       | ''            | _(暫無使用)_          |
 | status        | Int          |      | N       | 0             | 寶物狀態 <br /> 0：登記中, 1：販售中, 2：已售出, 3：分鑽中, 4：結案 |
 | boss_name     | varchar(255) |      | Y       |               | 怪物名稱              |
 | deadline      | DateTime     |      | Y       |               | 最後補登時間           |
