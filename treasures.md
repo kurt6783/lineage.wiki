@@ -10,7 +10,7 @@
 | 欄位名稱       | 資料型別       | Keys | 允許空值 | 預設值         | 欄位備註              |
 | ------------- | ------------ | ---- | ------- | ------------- | -------------------- |
 | id            | BigInt       | pk   | N       |               | 流水號                |
-| owner         | varchar(255) | fk   | N       |               | 寶物持有者 <br /> players.id  |
+| owner         | varchar(255) | fk   | N       |               | 寶物持有者 <br /> [players](https://github.com/kurt6783/lineage/wiki/players).id  |
 | product       | varchar(255) |      | N       |               | 寶物名稱              |
 | selling_price | Int          |      | Y       |               | 寶物售價              |
 | created_at    | DateTime     |      | Y       |               | 新增時間              |
@@ -21,7 +21,7 @@
 | deadline      | DateTime     |      | Y       |               | 最後補登時間           |
 | kill_at       | DateTime     |      | Y       |               | 擊殺時間              |
 | description   | varchar(300) |      | Y       |               | 備註，Line公告內容     |
-| players       | text         |      | Y       |               | 參與人員清單 json格式 <br /> players.id |
+| players       | text         |      | Y       |               | 參與人員清單 json格式 <br /> [players](https://github.com/kurt6783/lineage/wiki/players).id |
 | creator_id    | varchar(10)  |      | Y       |               | 新增人 <br /> admin_users.id |
 | updater_id    | varchar(10)  |      | Y       |               | 異動人 <br /> admin_users.id |
 | accountant_id | Int          |      | Y       |               | 收鑽者 <br /> admin_users.id |
