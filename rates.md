@@ -12,7 +12,7 @@
 | ------------- | ------------ | ---- | ------- | ------------- | -------------------- |
 | id            | BigInt       | pk   | N       |               | 流水號                |
 | name          | varchar(255) |      | N       |               | 項目                  |
-| proportion    | Int          |      | N       |               | 職業 <br /> 王族, 騎士, 黑妖, 妖精, 法師  |
+| proportion    | Int          |      | N       |               | 比例（％）            |
 | created_at    | DateTime     |      | Y       |               | 新增時間              |
 | creator_id    | varchar(10)  |      | Y       |               | 新增人 <br /> admin_users.id |
 | updated_at    | DateTime     |      | Y       |               | 異動時間              |
